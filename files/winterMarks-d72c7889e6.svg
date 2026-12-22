@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="32">
+<defs>
+ <radialGradient id="flake"><stop stop-color="white"/><stop offset=".45" stop-color="#f5fcff" stop-opacity=".95"/><stop offset="1" stop-color="#d0e6ff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="soft"><stop stop-color="white"/><stop offset="1" stop-color="#f3fcff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sole" x2=".5" y2="1"><stop stop-color="#293d54"/><stop offset="1" stop-color="#758795"/></linearGradient>
+</defs>
+<circle cx="16" cy="16" r="14" fill="url(#flake)"/>
+<circle cx="48" cy="16" r="16" fill="url(#soft)"/>
+<path d="M74 16 Q70 2 80 2 Q90 2 86 16 L83 19 H76 Z M75 22 H85 V28 Q80 32 75 28Z" fill="url(#sole)" stroke="#effaff" stroke-width="1.4"/>
+<path d="M75 8l5 2 5-2M75 13l5 2 5-2M77 25h6" fill="none" stroke="#acbecd" stroke-width="1.6"/>
+<g fill="url(#sole)" stroke="#e6f3ff" stroke-width="1">
+ <path d="M103 24 Q112 7 121 24 Q123 30 112 27 Q101 30 103 24Z"/>
+ <ellipse cx="102" cy="13" rx="3" ry="4"/><ellipse cx="109" cy="8" rx="3" ry="5"/>
+ <ellipse cx="116" cy="8" rx="3" ry="5"/><ellipse cx="122" cy="14" rx="3" ry="4"/>
+ <path d="M142 4 Q129 16 136 25 Q144 28 142 4Z M146 4 Q159 16 152 25 Q144 28 146 4Z"/>
+ <path d="M164 4l7 7-4 1zM161 14l9 3-4 3zM164 28l7-7-4-1zM188 4l-7 7 4 1zM191 14l-9 3 4 3zM188 28l-7-7 4-1z"/>
+ <ellipse cx="208" cy="16" rx="13" ry="10" opacity=".6"/>
+</g></svg>

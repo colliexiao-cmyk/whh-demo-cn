@@ -1,0 +1,1 @@
+import{t as e}from"./phaser.esm-CTbIuaw5.js";var t=class extends e.Scene{constructor(){super(`whh-demo-unused-FpvStageScene`)}};export{t as FpvStageScene};
